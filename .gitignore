@@ -1,0 +1,67 @@
+# ===============================
+# Node / Backend / Service Files
+# ===============================
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# ===============================
+# Environment / Secret files
+# ===============================
+
+# Ignore all .env files globally
+*.env
+
+# Ignore .env in frontend
+/frontend/.env
+
+# Ignore .env in backend services
+/backend/AIService/.env
+/backend/user/.env
+/backend/chat/.env
+/backend/mail/.env
+
+# ===============================
+# Build / Output / Dist files
+# ===============================
+dist/
+build/
+out/
+.next/
+.DS_Store
+
+# ===============================
+# OS & Editor files
+# ===============================
+*.swp
+*.swo
+*.swn
+*.sublime-workspace
+.idea/
+*.iml
+*.bak
+.vscode/
+
+# ===============================
+# Test coverage / Reports
+# ===============================
+coverage/
+*.lcov
+
+# ===============================
+# Docker / DevOps
+# ===============================
+docker-compose.override.yml
